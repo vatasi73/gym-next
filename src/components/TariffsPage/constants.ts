@@ -1,0 +1,2 @@
+export const DEFAULT_SELECTED_INDEX = 0;
+export const ERROR_DISPLAY_DURATION = 2000;
